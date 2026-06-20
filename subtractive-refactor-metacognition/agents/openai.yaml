@@ -1,0 +1,4 @@
+interface:
+  display_name: "Subtractive Refactor Metacognition"
+  short_description: "Align code to design through reversible pruning"
+  default_prompt: "Use $subtractive-refactor-metacognition to align this implementation with its design using reversible, evidence-backed pruning."
